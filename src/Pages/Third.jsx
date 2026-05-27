@@ -97,7 +97,7 @@ export default function Third() {
         </div>
 
         <h1 className="mt-5 bg-[#ffdce8] px-3 text-4xl font-bold text-[#4f315f] sm:text-5xl">
-           cute little memories ✨
+          cute little memories ✨
         </h1>
 
         <p className="mt-3 text-lg text-[#7f648d]">
@@ -123,7 +123,7 @@ export default function Third() {
             animate={{ opacity: 1, y: 0, rotate: 0 }}
             exit={{ opacity: 0, y: -40, rotate: 3 }}
             transition={{ duration: 0.5 }}
-            className="relative w-full max-w-sm rounded-[30px] border-2 border-[#efc7d5] bg-white/95 p-4 shadow-[0_8px_40px_rgba(184,158,224,0.20)] backdrop-blur"
+            className="relative w-[260px] sm:w-full max-w-[340px] rounded-[24px] sm:rounded-[30px] border-2 border-[#efc7d5] bg-white/95 p-3 sm:p-4 shadow-[0_8px_40px_rgba(184,158,224,0.20)] backdrop-blur"
           >
             {/* Flower */}
             <img
@@ -136,11 +136,11 @@ export default function Third() {
             <div className="absolute left-1/2 top-0 h-6 w-24 -translate-x-1/2 -translate-y-1/2 rounded-sm bg-pink-100/80 backdrop-blur" />
 
             {/* Image */}
-            <div className="overflow-hidden rounded-[22px] border border-pink-100 bg-[#fff7fb] p-1">
+            <div className="overflow-hidden rounded-[18px] sm:rounded-[22px] border border-pink-100 bg-[#fff7fb] p-1">
               <img
                 src={memories[current].image}
                 alt=""
-                className="h-[360px] w-full rounded-[18px] object-cover"
+                className="h-auto max-h-[320px] sm:max-h-[500px] w-full rounded-[14px] sm:rounded-[18px] object-contain"
               />
             </div>
 
@@ -150,7 +150,7 @@ export default function Third() {
             </p>
 
             {/* Caption */}
-            <p className="mx-auto mt-4 max-w-xs text-center text-[24px] italic leading-relaxed text-[#5f4a72] [font-family:'Caveat']">
+            <p className="mx-auto mt-4 max-w-xs text-center text-[18px] sm:text-[24px] italic leading-relaxed text-[#5f4a72] [font-family:'Caveat']">
               {memories[current].text}
             </p>
           </motion.div>
@@ -159,7 +159,7 @@ export default function Third() {
         {/* Right Button */}
         <button
           onClick={nextSlide}
-          className="flex h-14 w-14 shrink-0 items-center justify-center cursor-pointer rounded-full border border-pink-100 bg-white/90 text-[#c46b86] shadow-lg backdrop-blur transition hover:scale-105 active:scale-95"
+          className="flex h-10 w-10 sm:h-14 sm:w-14 shrink-0 items-center justify-center cursor-pointer rounded-full border border-pink-100 bg-white/90 text-[#c46b86] shadow-lg backdrop-blur transition hover:scale-105 active:scale-95"
         >
           <ChevronRight size={24} />
         </button>
@@ -176,7 +176,6 @@ export default function Third() {
   );
 }
 
-
 // const Third = () => {
 //   return (
 //     <div>Third</div>
@@ -184,4 +183,3 @@ export default function Third() {
 // }
 
 // export default Third
-
